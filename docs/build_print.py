@@ -7,11 +7,15 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
-EQ = '/tmp/claude-0/-home-claude/e34ac547-9d25-5693-9c29-89aaaa1dff19/scratchpad/print2/eq/'
+import os
+EQ = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'eq') + os.sep  # equation images (rendered LaTeX)
 
 
 def load(f):
-    j = json.load(open(f))
+    raw = open(f, 'rb').read()
+    if not raw.lstrip().startswith((b'{', b'[')):
+        return raw  # a plain .docx / .md export file
+    j = json.loads(raw)
     if isinstance(j, dict):
         return base64.b64decode(j['data']['bytes_b64'])
     t = ''.join(x['text'] for x in j if x['type'] == 'text')
@@ -47,6 +51,17 @@ for p in d.paragraphs:
             p.style = d.styles['Normal']
             p.alignment = WD_ALIGN_PARAGRAPH.CENTER
             p.add_run().add_picture(EQ + v + '.png', height=Mm(14))
+# pictures the docx export leaves as '[image: ...]' text: put the repo copy back in
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+FALLBACK = {'SDA 80 × 25 compact cylinder': os.path.join(REPO, 'manual', 'img', 'cylinder.jpg')}
+for p in d.paragraphs:
+    for k, v in FALLBACK.items():
+        if p.text.startswith('[image: ' + k) and os.path.exists(v):
+            for rr in list(p.runs):
+                rr._r.getparent().remove(rr._r)
+            p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+            p.add_run().add_picture(v, width=Mm(120))
+            print('restored', k)
 for s in d.sections:
     s.page_width = Mm(210); s.page_height = Mm(297)
     s.left_margin = s.right_margin = Mm(18); s.top_margin = Mm(20); s.bottom_margin = Mm(18)

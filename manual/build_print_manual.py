@@ -5,7 +5,10 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 def load(f):
-    j = json.load(open(f))
+    raw = open(f, 'rb').read()
+    if not raw.lstrip().startswith((b'{', b'[')):
+        return raw  # a plain .docx / .md export file
+    j = json.loads(raw)
     return base64.b64decode(j['data']['bytes_b64'])
 jdocx, jmd, out, mdout, date = sys.argv[1:6]
 open('export.docx', 'wb').write(load(jdocx))

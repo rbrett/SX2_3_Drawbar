@@ -28,8 +28,8 @@ A Belleville stack on a 7/16-20 drawbar holds the TTS holder. To release, an SDA
 ## Layout
 | Path | Contents |
 |---|---|
-| `docs/` | Printable design (docx + PDF, 14 Nov 2026), `design-doc.md` (full live design doc), `measurement-sheet.md` |
-| `manual/` | Build manual (printed docx + PDF, 14 Nov 2026), `build-manual.md`, `gcode_gen.py` (G-code generator), `backplot.py`, `build_print_manual.py`, `img/` |
+| `docs/` | Printable design (docx + PDF, 12 Dec 2026), `design-doc.md` (full live design doc), `measurement-sheet.md` |
+| `manual/` | Build manual (printed docx + PDF, 12 Dec 2026), `build-manual.md`, `gcode_gen.py` (G-code generator), `backplot.py`, `build_print_manual.py`, `img/` |
 | `gcode/` | Centroid Acorn programs O1101–O2202 (G21, G54, lower-left zero, 5000 rpm cap) and `index.json` (setups, tools, tool-centre spans) |
 | `calculator/` | `PDB_design_calculator.xlsx`, washer-stack comparison, `calc.py` / `build.py` that generate them |
 | `drawings/axonometric/` | Axonometric view of the assembly (PNG) and the three.js source that renders it |

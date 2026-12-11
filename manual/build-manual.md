@@ -23,7 +23,7 @@ This manual takes the power drawbar from bar stock to a commissioned machine. It
 | Collet thread depth (L1) and tip-to-spindle-face length (H) | Drawbar lengths | Sheet 3.5, 3.7 |
 | Flat-nose collet stick-out | Whether the collet nose is ground | Sheet 4.8 |
 | Spline crest and root diameters, file test | Collar bore size | Sheet section 8 |
-| JA40 fitted length | Spacer tubes behind the cylinder | Design doc, Open items |
+| JA40 fitted length (measured 16 Nov 2026: 54.7) | Spacer tubes behind the cylinder: 25 long (6.7) | Design doc, Open items |
 | Head weight W | Gas strut | Design doc, gas strut |
 | Coast-down time, Acorn spare I/O | K2T delay, wiring | Sheet 9.12, 9.13 |
 
@@ -127,7 +127,7 @@ The O1101 side-plate holes go through a stacked pair, 24 mm, so T13–T20 need a
 
 ## 4. Measurements and hold points
 
-None of these were measured by 14 Nov, so each is a **hold point**: don't start the operation in the right-hand column until the value is recorded here and on the measurement sheet. Most of the plate and block work doesn't depend on any of them and can start now (section 5).
+Only M7 had been measured by 12 Dec 2026, so each of the others is a **hold point**: don't start the operation in the right-hand column until the value is recorded here and on the measurement sheet. Most of the plate and block work doesn't depend on any of them and can start now (section 5).
 
 | # | Measure | How | Record | Holds |
 | --- | --- | --- | --- | --- |
@@ -137,7 +137,7 @@ None of these were measured by 14 Nov, so each is a **hold point**: don't start 
 | M4 | Flat-nose collet stick-out, clamped | Depth rod from the spindle nose to the collet face, holder clamped at about 20 Nm | \_\_\_\_ mm (limit 1.5) | Grinding the collet nose (only if over 1.5) |
 | M5 | Release stroke s\_r | Measurement sheet section 5: loosen in quarter turns (0.44 mm each on M12 × 1.75) until the holder drops and re-inserts freely | s\_r = \_\_\_\_ | Setting the hard stop (11); confirms 8 washers at 5.0 bar (good to about 1.2 mm; 1.6 mm needs 5.5 bar) |
 | M6 | Taper break effort | First tap in M5: light / firm / hard | \_\_\_\_ | Information for P, the push-out force |
-| M7 | JA40 fitted length on the cylinder rod, retracted | From the cylinder front face to the face of the JA stud nut | \_\_\_\_ (30 or less: no spacers) | Cutting spacer tubes (9) |
+| M7 | JA40 fitted length on the cylinder rod, retracted | From the cylinder front face to the face of the JA stud nut | 54.7 (16 Nov 2026: 121 from the cylinder's rear face to the JA stud-nut face, rod retracted, less the 66.28 body) | Cleared: spacer tubes 25 long and M12 × 60 cylinder screws (6.7, 9.5) |
 | M8 | Under the four base-plate M6 positions | Pilot-drill Ø3 at each position through the 9 mm casting top, or look underneath | Clear / rib at \_\_\_\_ | Drilling and tapping the head (9) |
 | M9 | Head weight W | Z coupling undone; luggage scale; average of the just-rising and just-falling readings, housing fitted | W = \_\_\_\_ N | Buying the gas strut |
 | M10 | Coast-down from 5,000 rpm (top speed) to stopped | Stopwatch | \_\_\_\_ s | Setting K2T (10) |
@@ -269,9 +269,9 @@ If the rod is induction-hardened linear shaft, use carbide for op 2: the case is
 
 Ø5 W1 silver steel, about 75 long; e-clip grooves just outside each side plate (outer faces at ±33 from the centreline, so grooves at about ±33.5). Cut one, check it on the assembled plates, then make the other three. Groove size from the DIN 6799 clip packet for a 5 mm shaft. Not hardened.
 
-### 6.7 Spacer tubes — hold point M7
+### 6.7 Spacer tubes (M7 measured)
 
-Only if the JA joint measures over 30 mm (M7): four tubes, bore 13, about 18 outside, length = M7 − 30, faced square. The M12 cylinder screws become 35 + that length.
+The JA joint measured 54.7 (M7, 16 Nov 2026), against the 30 the housing allows, so four tubes are needed: bore 13, about 18–20 outside, 25 long (54.7 − 30 = 24.7, rounded up), ends faced square and parallel within 0.05 so the cylinder sits square. The M12 cylinder screws become M12 × 60 (35 + 25), still 9 mm into the cylinder's thread. Rounding up parks the wedge 0.3 further forward at rest; the 25 stroke has about 10 to spare over the 15 the wedge needs. Before cutting, check the M14 stud is bottomed in the rod's thread and the JA socket is set as SMC says (to the bottom, back 1–2 turns): any length taken out there comes off the tubes.
 
 ## 7. Hardened parts
 
@@ -746,8 +746,8 @@ Hand check before going on: push the wedge through its full 15 mm stroke by hand
 ![SDA 80 × 25 cylinder](img/cylinder.jpg)
 
 1. Screw the JA joint's socket onto the M14 stud in the cylinder rod until it bottoms, back it off 1–2 turns, and lock it with thread adhesive (SMC instructions).
-2. Measure the JA joint gap (hold point M7, section 4). If it is over 30, make the four spacer tubes (6.7).
-3. Offer the cylinder up with the wedge retracted. Screw the joint's male stud into the wedge's JA nut and lock it. Bolt the cylinder to the mount plate with 4 × M12 (35 + spacer length) into its front threads.
+2. The JA joint measured 54.7 (M7), so fit the four 25 mm spacer tubes (6.7) between the mount plate and the cylinder's front face.
+3. Offer the cylinder up with the wedge retracted. Screw the joint's male stud into the wedge's JA nut and lock it. Bolt the cylinder to the mount plate with 4 × M12 × 60 through the plate and spacers into its front threads.
 4. Fix the mount plate to the side plates' front edges with 4 × M6 × 25 into the Helicoil inserts (H1, H2 on each plate). If the N holes do not line up, open them to Ø7.
 5. Push the wedge by hand through the cylinder rod (no air): the full stroke must still be smooth. Ports face the machine's left.
 
@@ -889,7 +889,7 @@ The largest spans are O1301 (127 × 119, because the chamfer and cut-out paths s
 | --- | --- | --- | --- | --- |
 | Collar clamp | 6 × M8 × 25, 12.9 | 4140 collar half | 32 | Design value; cross pattern, joint gaps equal |
 | Drawbar preload | 7/16-20 nut and jam nut | Drawbar | By stack height, not torque | 20.4 between the thrust washers (9.3) |
-| Cylinder to mount plate | 4 × M12 × (35 + spacer), 8.8 | Cylinder's aluminium body, 9 engaged | 40 | My judgement: limited by the aluminium thread |
+| Cylinder to mount plate | 4 × M12 × 60, 8.8, through 25 spacers | Cylinder's aluminium body, 9 engaged | 40 | My judgement: limited by the aluminium thread |
 | Mount plate to side plates | 4 × M6 × 25 | M6 Helicoil, 6060 | 8 |  |
 | Roof block to side plates | 4 × M8 × 25 | 6061 roof block | 18 |  |
 | Wear plate | 4 × M3 × 18 | O1, about 5 threads | 1 | Locating only |
@@ -906,7 +906,7 @@ Only the collar torque is a design value. The rest are my judgement: they are ab
 
 ### 12.3 Bought hardware
 
-The full list, with order status, is in the design doc's hardware list (all ordered 6 Nov 2026 except the spacer tubes; the Tormach 31319 washers were ordered 14 Nov 2026 and are awaiting delivery). The parts this manual fits are: M8 × 25 12.9 (6 + 2), 7/16-20 nut and jam nut, M14 × 1.5 × 40 stud and thin nut, M12 cylinder screws (4), M6 × 25 (4), M8 × 25 (4), Ø6 m6 × 20 dowels (2), M3 × 18 (4), M5 × 20 (8), M3 × 8 csk (2), M8 × 30 set screw and nut, M6 × 30 (4), M6 × 35 (4), M6 × 20 (4), Ø6 m6 × 16 dowels (2), Ø5 m6 × 10 dowels (2), Ø12 shaft collars (4), Ø12 × Ø16 × 20 bronze bushes (2), hold-down springs (2), cage springs (4), anvil lift springs (2), DIN 6799 e-clips for Ø5 (8), M6 Helicoil inserts (4), and optionally M8 Helicoil inserts (4).
+The full list, with order status, is in the design doc's hardware list (all ordered 6 Nov 2026; the spacer tubes are made (6.7), and the M12 cylinder screws must be 60 long; the Tormach 31319 washers were ordered 14 Nov 2026 and are awaiting delivery). The parts this manual fits are: M8 × 25 12.9 (6 + 2), 7/16-20 nut and jam nut, M14 × 1.5 × 40 stud and thin nut, M12 × 60 cylinder screws (4), M6 × 25 (4), M8 × 25 (4), Ø6 m6 × 20 dowels (2), M3 × 18 (4), M5 × 20 (8), M3 × 8 csk (2), M8 × 30 set screw and nut, M6 × 30 (4), M6 × 35 (4), M6 × 20 (4), Ø6 m6 × 16 dowels (2), Ø5 m6 × 10 dowels (2), Ø12 shaft collars (4), Ø12 × Ø16 × 20 bronze bushes (2), hold-down springs (2), cage springs (4), anvil lift springs (2), DIN 6799 e-clips for Ø5 (8), M6 Helicoil inserts (4), and optionally M8 Helicoil inserts (4).
 
 ### 12.4 References
 

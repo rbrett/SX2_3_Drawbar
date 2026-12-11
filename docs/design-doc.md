@@ -645,7 +645,7 @@ Windows 14.3 × 36.6, centres (17, 20.5) and (35, 20.5), 18 pitch; rollers Ø14 
 
 **Cylinder as fitted: SDA 80 × 25** (measured 28 Oct 2026)
 
-&#91;image: SDA 80 × 25 compact cylinder, rod end up, with PC10-03 push-in fittings on the port side\]
+![SDA 80 × 25 compact cylinder, rod end up, with PC10-03 push-in fittings on the port side](../manual/img/cylinder.jpg)
 
 | Feature | Measured | Notes |
 | --- | --- | --- |
@@ -767,7 +767,7 @@ Rows 1–8 and 20–29 are common to List A (lever design, Appendix B).
 | 13 | Floating joint | 1 | SMC JA40-14-150 floating joint, M14 × 1.5, rated 4,400 N tension/compression,&#32; plus an M14 × 1.5 × 40 grade 10.9 or 12.9 stud (or fine-thread bolt with the head cut off) into the rod; check the joint's overall length against the rod-to-wedge gap | Pneumatics supplier | — | Purchased |
 | 14 | Housing side plates | 2 | 12 mm 6060, 130 × 189, a mirrored pair: fork window, collar notch, anvil lift pockets and all holes as the side plate drawing | Aluminium supplier | — | Purchased |
 | 15 | Roof block | 1 | 6061-T6, 19 × 60 × 42 mm finished (from 20 mm plate; 19 because the wear plate is 5 mm); 4 × Ø3.4 holes counterbored Ø6.5 × 3.5 for M3 × 18 | Aluminium supplier (stock received 6 Nov 2026) | — | Purchased |
-| 16 | Cylinder mount plate | 1 | 12 mm 6060, 100 × 100, Ø40 centre bore; 4 × M12 × 1.75 socket heads into the cylinder's front threads; 4 × M6 × 25 into the side plates' front edges; spacer tubes on the M12s if the JA joint needs more room | Aluminium supplier (12 × 160 bar), fastener supplier | — | Purchased |
+| 16 | Cylinder mount plate | 1 | 12 mm 6060, 100 × 100, Ø40 centre bore; 4 × M12 × 1.75 socket heads into the cylinder's front threads; 4 × M6 × 25 into the side plates' front edges; 25 mm spacer tubes on the M12s (JA joint measured 54.7 mm, 16 Nov 2026) | Aluminium supplier (12 × 160 bar), fastener supplier | — | Purchased |
 | 17 | Fork plate | 1 | 16 mm mild steel, 92 × 66, slot 54 wide with an R27 end; slides through the side-plate windows under the collar flange and rests on the plates' feet; 4 × M6 × 30 up through the feet | Steel supplier | — | Purchased |
 | 18 | Anvil parts | 1 set | Rear thrust bar, 6061-T6 10 × 30 × 42, faced with a 3 × 25 × 40 bronze strip; 2 × Ø5 m6 × 10 dowel pins (ISO 8734) as lift pins, pressed into the reamed H7 holes; 2 light springs under them | Engineering supplier | Bronze strip still to buy; bar stock, dowels and springs ordered 6 Nov 2026 | Committed |
 | 19 | Hard stop | 1 | M8 set screw and lock nut in a rear stop block (6061-T6 10 × 20 × 42) between the side plates | Fastener supplier | — | Purchased |
@@ -795,14 +795,8 @@ Rows 1–8 and 20–29 are common to List A (lever design, Appendix B).
 | Engineering supplier | 12, 17, 18, 20 | Mild steel 16 × 100 × 70 (fork plate, purchased 6 Nov 2026); 2 mm brass sheet about 100 × 50 (cages); bronze strip 3 × 25 × 40; Ø12 h6 ground rod, one length at least 300 for 2 × 140 (unhardened ground bar is easier to turn the M8 spigot on than induction-hardened linear shaft); 2 bronze bushes Ø12/Ø16 × 20; 4 × Ø12 shaft collars |
 | Gas spring supplier | 32 | Z-axis gas strut, once the head weight is measured (see Z-axis gas strut) |
 | Fasteners | 7, 8, and the hardware list | Everything in the hardware list below: screws, dowels, springs, e-clips and thread inserts |
-| Pneumatics | 22, 23, 26 | Filter-regulator with gauge, 1/4″; \
-5/2 single-solenoid, spring-return valve, 24 VDC, 1/4 BSP (for example 4V210-08), with an LED and suppression DIN plug; \
-10 mm PU tube about 3 m; \
-2 × PC10-02 for the valve plus a fitting for the regulator |
-| Electrical | 27, 31 | Momentary NO panel pushbutton; \
-1 A fuse and DIN-rail holder; \
-DIN-rail terminals; \
-1N4007 diode |
+| Pneumatics | 22, 23, 26 | Filter-regulator with gauge, 1/4″; <br>5/2 single-solenoid, spring-return valve, 24 VDC, 1/4 BSP (for example 4V210-08), with an LED and suppression DIN plug; <br>10 mm PU tube about 3 m; <br>2 × PC10-02 for the valve plus a fitting for the regulator |
+| Electrical | 27, 31 | Momentary NO panel pushbutton; <br>1 A fuse and DIN-rail holder; <br>DIN-rail terminals; <br>1N4007 diode |
 | Hardware store | 29 | MoS₂ grease, anti-seize, thread-locker |
 
 The floating joint (row 13) can be ordered as the SMC JA40-14-150, whose 4,400 N rating covers the load; confirm its length against the rod-to-wedge gap first. The head measurements are in and the housing stock was bought on 6 Nov 2026.
@@ -815,8 +809,8 @@ The floating joint (row 13) can be ordered as the SMC JA40-14-150, whose 4,400 N
 | Heavy hex nut and jam nut | 1 + 1, plus spares | 7/16-20 UNF, grade 8 | Drawbar preload | Ordered 6 Nov 2026 |
 | Stud | 1 | M14 × 1.5 × 40, grade 10.9 or 12.9 (or a fine-thread bolt with the head cut off) | Cylinder rod to JA joint | Ordered 6 Nov 2026 |
 | Thin nut | 1 | M14 × 1.5 (if not supplied with the JA) | JA stud, locked against the wedge end | Ordered 6 Nov 2026 |
-| Socket head cap screw | 4 | M12 × (35 + spacer length); through the 12 mm plate this engages 9 mm of the cylinder's 14 mm thread | Cylinder to mount plate | Ordered 6 Nov 2026 |
-| Spacer tube | 4 | Ø13 ID, length set from the JA measurement (may be none) | Behind the cylinder | Not ordered: length set after the JA measurement |
+| Socket head cap screw | 4 | M12 × 60 (35 + 25 spacer); through the 12 mm plate and spacer this engages 9 mm of the cylinder's 14 mm thread. Check the length that was ordered | Cylinder to mount plate | Ordered 6 Nov 2026 |
+| Spacer tube | 4 | Ø13 ID, about Ø18–20 OD, 25 long, ends faced square (JA measured 54.7 − 30 = 24.7, rounded up) | Behind the cylinder | To make: 25 long |
 | Socket head cap screw | 4 | M6 × 25 | Mount plate to side-plate front edges | Ordered 6 Nov 2026 |
 | Socket head cap screw | 4 | M8 × 25 | Roof block to side plates | Ordered 6 Nov 2026 |
 | Dowel pin, ISO 8734 | 2 | Ø6 m6 × 20 | Roof block to side plates | Ordered 6 Nov 2026 |
@@ -854,9 +848,9 @@ The release stroke is the critical input; most other dimensions follow from it.
 - [ ] File-test the spline: if it is soft, the grooved, positive-hold collar is available as a fallback
 - [ ] Pilot-drill, or look under the head top, at the four new M6 base-plate positions to make sure they miss any ribs
 - [ ] Spindle coast-down time (sheet 9.12) to set the K2T off-delay
-- [ ] Measure the JA40-14-150 fitted to the rod, cylinder retracted: from the cylinder front face to the face of the JA's stud nut. Up to 30 mm fits as drawn; anything over 30 mm is the length of the spacer tubes behind the cylinder
+- [x] Measure the JA40-14-150 fitted to the rod, cylinder retracted: from the cylinder front face to the face of the JA's stud nut. Up to 30 mm fits as drawn; anything over 30 mm is the length of the spacer tubes behind the cylinder. Measured 16 Nov 2026: 121 from the cylinder's rear face, so 54.7 from the front face; spacers 25 mm, screws M12 × 60
 - [ ] Cylinder rod side play (sheet 7.13), for information
-- [ ] Quick check: the cylinder's rod boss is under Ø38, so it clears the mount plate's Ø40 bore (only matters if no spacers are needed)
+- [x] Quick check: the cylinder's rod boss is under Ø38, so it clears the mount plate's Ø40 bore (no longer needed: the 25 mm spacers hold the boss clear of the plate)
 - [ ] Lengths of the Ø16 and Ø65 bars as delivered, against the cutting list: the Ø65 needs at least 70 for the 64 mm collar (84 if the thrust washers come from it); the Ø50 is 150, which is enough
 - [ ] Head weight W for the gas strut: Z coupling undone, luggage scale, average of the just-rising and just-falling readings; then the strut's column and head bracket positions
 - [x] Alloy of the 12 × 160 flat bar: 6060 (confirmed 7 Nov 2026). Confirm the temper from the label or certificate (T5 assumed)
